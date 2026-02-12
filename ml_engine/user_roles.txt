@@ -1,0 +1,185 @@
+Machine Learning Engineer : Python, Scikit-learn, TensorFlow/PyTorch, SQL, Feature Engineering, Model Deployment, Git, REST APIs
+
+AI Engineer : Python, Deep Learning, Computer Vision, NLP, TensorFlow/PyTorch, OpenAI APIs, Model Integration, Flask/FastAPI
+
+Data Scientist : Python, Pandas, NumPy, Statistics, Machine Learning, SQL, Data Visualization (Matplotlib/Power BI/Tableau)
+
+Applied Scientist : Advanced ML, Deep Learning, Research Papers, Python, Experiment Design, Statistics, Optimization
+
+Research Scientist (AI/ML) : Mathematics (Linear Algebra, Probability), ML Theory, PyTorch/TensorFlow, Paper Writing, Research Tools
+
+Data Engineer : Python, SQL, Spark, Hadoop, ETL Pipelines, Airflow, Cloud (AWS/GCP/Azure), Data Warehousing
+
+MLOps Engineer : Docker, Kubernetes, CI/CD, MLflow, GitHub Actions, Model Monitoring, Cloud Platforms, Python
+
+Computer Vision Engineer : OpenCV, CNNs, YOLO, TensorFlow/PyTorch, Image Processing, Annotation Tools, Deployment
+
+NLP Engineer : NLTK, SpaCy, Transformers, BERT/LLMs, Text Preprocessing, HuggingFace, Python, APIs
+
+Generative AI Engineer : LLMs, Prompt Engineering, RAG, LangChain, Fine-Tuning, Vector Databases, OpenAI APIs, Python
+
+AI Product Engineer : Python, ML Basics, System Design, APIs, Product Thinking, User Requirements, Analytics
+
+Robotics AI Engineer : ROS, Python/C++, SLAM, Computer Vision, Reinforcement Learning, Control Systems
+
+AI Solutions Architect : Cloud Architecture, ML Pipelines, System Design, Security, AWS/Azure/GCP, Cost Optimization
+
+Business Intelligence Analyst (AI-based) : SQL, Power BI/Tableau, Python, Statistics, ML Basics, Data Modeling
+
+AI Quality / Model Validation Engineer : Model Testing, Bias Detection, Statistics, Data Validation, Python, Explainable AI
+
+Embedded Systems Engineer : C/C++, Microcontrollers (8051/AVR/ARM), Embedded C, RTOS, UART/SPI/I2C, Debugging
+
+VLSI Design Engineer : Digital Electronics, Verilog/VHDL, CMOS, Timing Analysis, ASIC/FPGA Basics
+
+FPGA Engineer : Verilog/VHDL, Xilinx/Intel FPGAs, Timing Constraints, Simulation, Hardware Debug
+
+IoT Engineer : Sensors, Microcontrollers, Embedded C, Python, MQTT, Cloud IoT Platforms, Networking Basics
+
+Signal Processing Engineer : Signals & Systems, DSP, MATLAB, Filters, Fourier Transform, Python
+
+Communication Systems Engineer : Analog & Digital Communication, RF Basics, MATLAB, Modulation Techniques
+
+RF Engineer : RF Circuits, Antennas, Microwave Engineering, Network Analyzers, EM Theory
+
+Control Systems Engineer : Control Theory, MATLAB/Simulink, PID Controllers, State Space Models
+
+Hardware Design Engineer : Analog & Digital Circuits, PCB Design, Schematics, Power Electronics, Testing
+
+Automation Engineer : PLC, SCADA, Sensors, Industrial Communication, Control Systems
+
+Semiconductor Process Engineer : Semiconductor Physics, Fabrication Process, Yield Analysis, Cleanroom Tools
+
+Test & Validation Engineer (ECE) : Hardware Testing, Debugging, Lab Instruments, Test Automation
+
+Network Engineer : Computer Networks, TCP/IP, Routing, Switching, Network Security
+
+Telecom Engineer : Telecom Protocols, Optical Fiber, Wireless Systems, Network Planning
+
+Electronics Systems Engineer : System Integration, Embedded + Hardware + Testing, Documentation
+
+Power Systems Engineer : Power Generation, Transmission & Distribution, Load Flow Analysis, Power System Protection
+
+Electrical Design Engineer : Electrical Layouts, AutoCAD Electrical, Panel Design, Wiring Diagrams, IEC/IEEE Standards
+
+Power Electronics Engineer : Converters, Inverters, SMPS, IGBTs/MOSFETs, MATLAB/Simulink
+
+Electrical Maintenance Engineer : Motors, Transformers, Switchgear, Fault Analysis, Preventive Maintenance
+
+Energy Management Engineer : Energy Auditing, Power Quality, Efficiency Analysis, Smart Meters
+
+Renewable Energy Engineer : Solar/Wind Systems, PV Design, Inverters, Grid Integration, HOMER Software
+
+Substation Engineer : Substation Equipment, Protection Relays, SCADA, Testing & Commissioning
+
+High Voltage Engineer : Insulation Systems, HV Testing, Lightning Protection, Surge Arresters
+
+Traction Power Engineer (Railways/Metro) : Electric Traction, Overhead Equipment, Substations, Power Supply Systems
+
+Industrial Electrical Engineer : Motors, Drives, MCC Panels, Plant Power Distribution, Safety Standards
+
+Instrumentation & Electrical Engineer : Sensors, Calibration, Process Control, Plant Instrumentation
+
+Switchgear Design Engineer : Circuit Breakers, Relays, Protection Systems, IEC Standards
+
+Power Plant Engineer : Boilers, Turbines, Generators, Plant Electrical Systems, Operations
+
+Electric Vehicle Powertrain Engineer : Battery Systems, Motor Drives, BMS, Charging Systems
+
+Grid Operations Engineer : Load Dispatch, Grid Monitoring, SCADA, Power Trading Basics
+
+Software Developer / Software Engineer : Programming (Java/Python/C++), OOP, Data Structures & Algorithms, Git
+
+Full Stack Developer : HTML, CSS, JavaScript, React/Angular, Node.js, Express, SQL/NoSQL
+
+Backend Developer : Java/Spring Boot or Node.js/Django, REST APIs, Databases, Authentication, Caching
+
+Frontend Developer : HTML, CSS, JavaScript, React/Vue, Responsive Design, Browser APIs
+
+DevOps Engineer : Linux, Docker, Kubernetes, CI/CD, Cloud (AWS/Azure/GCP), Monitoring
+
+Cloud Engineer : Cloud Services, Virtualization, Networking, Security, Terraform
+
+Mobile App Developer : Android (Kotlin/Java) or iOS (Swift) or Flutter/React Native
+
+Web Application Security Engineer : OWASP, Web Security, Pen Testing Basics, Secure Coding
+
+Site Reliability Engineer (SRE) : Linux, System Design, Monitoring, Automation, Incident Management
+
+Database Administrator (DBA) : SQL, Performance Tuning, Backup & Recovery, Indexing, Security
+
+QA / Software Test Engineer : Manual Testing, Automation (Selenium/Cypress), Test Design, Bug Tracking
+
+Game Developer : C++, C#, Unity/Unreal Engine, Physics Engines, Game Logic
+
+Blockchain Developer : Solidity, Smart Contracts, Web3.js, Ethereum, Cryptography Basics
+
+ERP / SAP Technical Consultant : ABAP, SAP Modules, Business Process Integration
+
+Low-Code / No-Code Developer : PowerApps, Mendix, OutSystems, Workflow Automation
+
+Mechanical Design Engineer : AutoCAD, SolidWorks/CATIA, Machine Design, GD&T, Materials Science
+
+Production Engineer : Manufacturing Processes, Lean, Six Sigma, Plant Operations, Quality Control
+
+Quality Control Engineer (Manufacturing) : Inspection Tools, ISO Standards, SPC, Root Cause Analysis
+
+Maintenance Engineer (Mechanical/Plant) : Equipment Maintenance, Hydraulics, Pneumatics, TPM, Safety
+
+Civil Site Engineer : Construction Management, AutoCAD, Estimation, Structural Drawings, Site Safety
+
+Structural Design Engineer : STAAD/ETABS, RCC Design, Structural Analysis, IS Codes
+
+Environmental Engineer : Waste Management, Pollution Control, Environmental Laws, EIA
+
+Mining Engineer : Mine Planning, Drilling & Blasting, Safety Management, Surveying
+
+Chemical Process Engineer : Process Design, Mass & Energy Balance, Aspen/HYSYS, Plant Operations
+
+Petroleum Engineer : Reservoir Engineering, Drilling Technology, Well Logging, Production Systems
+
+Metallurgical Engineer : Material Testing, Heat Treatment, Failure Analysis, Alloy Design
+
+Textile Engineer : Fiber Technology, Fabric Production, Quality Testing, Dyeing Processes
+
+Automobile Engineer : Vehicle Systems, Engine Design, Diagnostics, CAD, Testing
+
+Industrial Safety Engineer : Safety Audits, Risk Assessment, OSHA Standards, Accident Prevention
+
+Construction Planning Engineer : Primavera/MS Project, Scheduling, Resource Planning, Cost Control
+
+Systems Engineer : System Design, Requirements Engineering, UML/SysML, Hardware–Software Integration, Testing, Documentation
+
+Product Engineer : Domain Knowledge, CAD/Software Basics, Prototyping, Debugging, Version Control, Product Lifecycle
+
+Technical Consultant : Domain Expertise, SQL/Basic Coding, Problem Solving, Client Communication, Documentation
+
+Application Engineer : Product Knowledge, Troubleshooting, Configuration, Scripting, Customer Interaction
+
+Field Service Engineer : Installation, Diagnostics, Hardware Handling, Safety Procedures, On-site Troubleshooting
+
+Technical Support Engineer (Core/IT) : OS Basics, Networking Fundamentals, Product Debugging, Ticketing Tools, Communication
+
+Validation Engineer : Test Planning, Verification & Validation, Standards Compliance, Data Analysis, Documentation
+
+Calibration Engineer : Sensors & Instruments, Measurement Standards, Data Logging, Error Analysis, Lab Equipment
+
+Reliability Engineer : Failure Analysis (FMEA), Statistics, MTBF/MTTR, Root Cause Analysis, Testing Methods
+
+Tool Design Engineer : Tool & Die Design, CAD (SolidWorks/CATIA), Manufacturing Processes, GD&T
+
+Commissioning Engineer : System Integration, Electrical/Mechanical Basics, Testing, Safety Standards, Troubleshooting
+
+Platform Engineer : Linux, Cloud Infrastructure, Automation Scripts, CI/CD, Monitoring Tools
+
+Integration Engineer : APIs, Middleware, Data Formats (JSON/XML), System Integration, Debugging
+
+Configuration / Release Engineer : Build Tools, Version Control, Release Pipelines, Environment Management
+
+Technical Writer (Engineering) : Technical Documentation, API Docs, Standards Writing, Communication Skills
+
+Business Analyst (Technical) : Requirement Analysis, SQL, Data Modeling, Process Mapping, Stakeholder Communication
+
+Pre-Sales Engineer : Product Demos, Technical Presentations, Solution Design, Client Handling
+
+Operations Engineer : Process Optimization, Monitoring Systems, Troubleshooting, Reporting, Coordination
